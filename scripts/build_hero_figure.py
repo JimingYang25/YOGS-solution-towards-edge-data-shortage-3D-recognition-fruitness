@@ -83,13 +83,16 @@ def _tight_tiles_2x2(
 
 def main() -> None:
     yogs_root = Path(__file__).resolve().parents[1]
-    seg_root = Path("D:/Desktop/projects/segment_gaussian")
 
     p1_rgb = _load_rgb(yogs_root / "data/jar_frames/frame_0003.png")
     p1 = _overlay_trimask(p1_rgb, yogs_root / "data/segmentation/jar/masks/frame_0003.png")
 
-    p2 = _load_rgb(seg_root / "outputs/jar/inspection/frame_0003_rgb.png")
-    p3 = _load_rgb(seg_root / "outputs/jar_4096/inspection/frame_0003_rgb.png")
+    sheet = _load_rgb(yogs_root / "assets/jar/jar_512_vs_4096.png")
+    row_h, col_w = sheet.shape[0] // 4, sheet.shape[1] // 3
+    # Row index 2 corresponds to frame_0003; strip thin caption strip at the top of the row.
+    y0, y1 = 2 * row_h + 24, 3 * row_h
+    p2 = sheet[y0:y1, 1 * col_w : 2 * col_w, :]
+    p3 = sheet[y0:y1, 2 * col_w : 3 * col_w, :]
 
     p4_full = _load_rgb(yogs_root / "assets/redcan_ablations/camera_coverage_109deg.png")
     # Crop left Map-0 3D direction sphere so labels are legible at panel scale.

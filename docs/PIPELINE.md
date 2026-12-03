@@ -111,21 +111,15 @@ Every frame calls the admission gate, but **static_scene_verified stays false**.
 
 The following optional reproduction runs the full suite and creates a timestamped fresh replay using the measured replay13 configuration. The assistant is authorized to execute these checks autonomously; completed replays are already preserved and need not be repeated without a new hypothesis.
 
-```powershell
-cd D:/Desktop/projects/segment_gaussian
-& {
-    $ErrorActionPreference = 'Stop'
-    $python = 'F:/conda/envs/slam_gau/python.exe'
-    $tag = Get-Date -Format yyyyMMdd_HHmmss
-    New-Item -ItemType Directory -Force -Path ./.test_work | Out-Null
-    $env:PYTHONPATH = "$pwd/.runtime/test_tools;$pwd/src;$pwd/.runtime/gsplat153_wheels"
-    $env:PYTEST_DISABLE_PLUGIN_AUTOLOAD = '1'
-    & $python -m pytest tests -q --basetemp "./.test_work/frontend_$tag"
-    if ($LASTEXITCODE -ne 0) { throw 'Frontend checks failed; replay skipped.' }
-    $capture = './data/usb_captures/session_20261123_141635_584619/videos'
-    & $python -m segment_gaussian.tools.replay_frontend --video "$capture/video_001.avi" --timestamps "$capture/video_001.timestamps.csv" --calibration ./metadata/calibration_usb_20261122_181008.json --model ./models/yolo11n-seg.pt --allow-low-baseline-keyframes --output "./sessions/quality_dev_02/frontend_$tag"
-    if ($LASTEXITCODE -ne 0) { throw 'Replay failed; inspect failure.json.' }
-}
+```bash
+python -m pytest tests -q
+python -m segment_gaussian.tools.replay_frontend \
+    --video ./data/usb_captures/video_001.avi \
+    --timestamps ./data/usb_captures/video_001.timestamps.csv \
+    --calibration ./metadata/calibration_usb_20261122_181008.json \
+    --model ./models/yolo11n-seg.pt \
+    --allow-low-baseline-keyframes \
+    --output ./outputs/frontend_replay
 ```
 
 Inspect the report, tracking CSV, contact sheet and native pose overlays before changing thresholds or training on poses. `frames.jsonl` stores tracking-time candidate poses/gate reasons; `keyframes.json` stores final BA-adjusted keyframes; `landmarks.npz` stores confirmed map points, including subsequently triangulated points. `trajectory.png` uses arbitrary units and does not connect lost intervals. Reports fingerprint inputs/model/code and record BA/recovery/spatial policy. Outputs refuse overwrites; failed runs retain partial records and `failure.json`.
@@ -148,14 +142,19 @@ The real CPU monocular executable and private WSL build are documented in [the b
 
 For a fresh reproduction of the frozen conditional comparison:
 
-```powershell
-$env:PYTHONPATH = "$pwd/src;$pwd/.runtime/gsplat153_wheels"
-$python = 'F:/conda/envs/slam_gau/python.exe'
-$surfelRun = "./sessions/surfels_$(Get-Date -Format yyyyMMdd_HHmmss)"
-& $python -m segment_gaussian.tools.train_surfels --scene ./sessions/redcan_wide_gs_01/train/sfm/scene.json --config ./configs/training/tiled_4096.json --output "$surfelRun/training"
-if ($LASTEXITCODE -ne 0) { throw 'Surfel training failed; inspection skipped.' }
-& $python -m segment_gaussian.tools.inspect_surfels --train-scene ./sessions/redcan_wide_gs_01/train/sfm/scene.json --evaluation-scene ./sessions/redcan_wide_gs_01/evaluation/scene.json --checkpoint "$surfelRun/training/final.pt" --baseline-checkpoint ./sessions/redcan_wide_gs_01/training/final.pt --calibration ./metadata/calibration_usb_20261122_181008.json --output "$surfelRun/inspection"
-if ($LASTEXITCODE -ne 0) { throw 'Surfel inspection failed.' }
+```bash
+python -m segment_gaussian.tools.train_surfels \
+    --scene ./outputs/redcan_wide_gs_01/train/sfm/scene.json \
+    --config ./configs/training/tiled_4096.json \
+    --output ./outputs/surfels_run/training
+
+python -m segment_gaussian.tools.inspect_surfels \
+    --train-scene ./outputs/redcan_wide_gs_01/train/sfm/scene.json \
+    --evaluation-scene ./outputs/redcan_wide_gs_01/evaluation/scene.json \
+    --checkpoint ./outputs/surfels_run/training/final.pt \
+    --baseline-checkpoint ./outputs/redcan_wide_gs_01/training/final.pt \
+    --calibration ./metadata/calibration_usb_20261122_181008.json \
+    --output ./outputs/surfels_run/inspection
 ```
 
 The frozen camera geometry uses all-RGB SfM, including reserved RGB, and the views were inspected during development. Reserved renders therefore measure conditional rendering quality, not an independent-SfM benchmark. Completed trials should be inspected before any new optimization.
@@ -164,10 +163,8 @@ Optional aligned relative depth is an isolated extension. `segment_gaussian.tool
 
 ## Tests
 
-```powershell
-$env:PYTHONPATH = "$pwd/.runtime/test_tools;$pwd/src;$pwd/.runtime/gsplat153_wheels"
-$env:PYTEST_DISABLE_PLUGIN_AUTOLOAD = '1'
-& $python -m pytest tests -q --basetemp ./.test_work/tests
+```bash
+pytest tests -q
 ```
 
 Latest full regression (2026-11-24): **307 passed in41.89s** under slam_gau. Optional depth checks cover robust inverse-depth alignment, invalid/reversed fits, supported-only gradients, scene binding, rejected maps and real trainer integration. New surface checks cover perspective intersections, analytic compositing, finite-difference/CUDA gradients, recomputed rendering, PCA initialization, depth normals, exterior opacity and full-resolution mesh-gap rejection. Two warnings come from the deliberate infinity rejection fixture. Coverage includes strict native protocol frame/time/types/rigid transforms, reused-map reset generations, revisions, bounded replacement/copying, timeout/cleanup reporting, native decoded-pixel and raw recorder preservation, host timing/calibration, SfM, pipeline provenance/resume, YOLO association, geometry/BA, frontend recovery and renderer gradients. Both complete native worker replays exited0, preserved every submitted frame, matched original CSV identities/hashes and left no native stream processes. These checks establish the tested integration contracts; physical USB/display latency, ground-truth accuracy, target approval and complete scanner behavior remain unverified. See `metadata/layout_migration.json` for retained PLY integrity evidence.

@@ -81,12 +81,10 @@ $$\mathcal{L}_{\text{dist}} = 2 \sum_{i} w_i \left( m_i^2 P(w)_i + P(w m^2)_i - 
 
 ## 6. Live Demo Checklist for Tomorrow
 
-1. Open [`assets/hero_showcase.png`](assets/hero_showcase.png) + the 3 GIFs in [`assets/jar/`](assets/jar) side by side.
+1. Open [`assets/hero_showcase.png`](assets/hero_showcase.png), [`assets/jar_3d_turntable.gif`](assets/jar_3d_turntable.gif), and [`assets/jar_3d_multiview_card.png`](assets/jar_3d_multiview_card.png) side by side.
 2. Run in terminal (~15s):
-   ```powershell
-   cd D:/Desktop/projects/YOGS
-   $env:PYTHONPATH = "D:/Desktop/projects/YOGS/src;D:/Desktop/projects/segment_gaussian/.runtime/gsplat153_wheels"
-   F:/conda/envs/slam_gau/python.exe scripts/demo_summary.py
+   ```bash
+   python scripts/demo_summary.py
    ```
 3. Point interviewers directly to the readable pure-PyTorch kernels:
    - 3DGS tiled forward/recomputed backward: [`src/segment_gaussian/tiled_renderer.py`](src/segment_gaussian/tiled_renderer.py)

@@ -132,10 +132,15 @@ flowchart LR
 <details open>
 <summary><b>1-Command Live Verification & Benchmark Demo (~15s)</b></summary>
 
-```powershell
-cd D:/Desktop/projects/YOGS
-$env:PYTHONPATH = "D:/Desktop/projects/YOGS/src;D:/Desktop/projects/segment_gaussian/.runtime/gsplat153_wheels"
-F:/conda/envs/slam_gau/python.exe scripts/demo_summary.py
+```bash
+git clone https://github.com/JimingYang25/YOGS-solution-towards-edge-data-shortage-3D-recognition-fruitness.git
+cd YOGS-solution-towards-edge-data-shortage-3D-recognition-fruitness
+
+# Install in editable mode (Python 3.10–3.12, PyTorch with CUDA recommended)
+pip install -e ".[segmentation,test]"
+
+# Run 1-command PLY audit, benchmark summary, and live 3DGS/2DGS renderer check
+python scripts/demo_summary.py
 ```
 
 Validates all `6` exported `.ply` assets (`17` float32 properties, finite weights), prints Jar & Red-Can benchmark tables, and executes a live pure-PyTorch CUDA forward+backward check for both `tiled_renderer` (3DGS) and `surfel_renderer` (2DGS).
@@ -145,22 +150,19 @@ Validates all `6` exported `.ply` assets (`17` float32 properties, finite weight
 <details>
 <summary><b>CLI, Full 307-Test Suite & Training From Scratch</b></summary>
 
-```powershell
-# Inspect CLI
-F:/conda/envs/slam_gau/python.exe -m segment_gaussian --help
+```bash
+# Inspect CLI (or: python -m segment_gaussian --help)
+yogs --help
 
-# Run full regression suite (Expected: 307 passed, 2 warnings)
-New-Item -ItemType Directory -Force -Path .test_work | Out-Null
-$env:PYTEST_DISABLE_PLUGIN_AUTOLOAD = "1"
-$env:PYTHONPATH = "D:/Desktop/projects/YOGS/src;D:/Desktop/projects/segment_gaussian/.runtime/test_tools;D:/Desktop/projects/segment_gaussian/.runtime/gsplat153_wheels"
-F:/conda/envs/slam_gau/python.exe -m pytest --basetemp=.test_work/run -q
+# Run full regression suite (Expected: 307 passed)
+pytest -q
 
-# Re-run Jar 4,096-Gaussian pipeline from calibrated 26 frames + YOLO tri-masks
-$env:PYTHONPATH = "D:/Desktop/projects/YOGS/src;D:/Desktop/projects/segment_gaussian/.runtime/gsplat153_wheels"
-F:/conda/envs/slam_gau/python.exe -m segment_gaussian pipeline --config configs/jar_object_4096.json
+# Re-run the Jar 4,096-Gaussian pipeline from the included 26 calibrated frames + YOLO tri-masks
+yogs pipeline --config configs/jar_object_4096.json
+
+# Optional: regenerate README 3D visuals from jar_4096.ssproj
+python scripts/render_readme_visuals.py
 ```
-
-*(In a fresh environment installed via `pip install -e .[test]`, omit `.runtime/...` paths and use `$env:PYTHONPATH = "$pwd/src"`.)*
 
 </details>
 
