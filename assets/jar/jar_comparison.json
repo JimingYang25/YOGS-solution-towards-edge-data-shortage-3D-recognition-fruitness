@@ -1,0 +1,253 @@
+{
+  "baseline_fg_l1": 0.0578648758192475,
+  "candidate_fg_l1": 0.034694840415165976,
+  "baseline_fg_psnr_db": 21.181448936462402,
+  "candidate_fg_psnr_db": 24.829194435706505,
+  "baseline_bg_alpha": 0.006421137463453656,
+  "candidate_bg_alpha": 0.0031597878685435997,
+  "frames": 26,
+  "baseline_gaussians": 512,
+  "candidate_gaussians": 4096,
+  "views_with_lower_fg_l1": 26,
+  "scene_sha256": "2ad023ee3eead932b550ecb14ff13a3b76881d1d4e2a42f8ca5bee97c4c6dc7c",
+  "identical_pixel_grid_and_masks": true,
+  "held_out_test": false,
+  "baseline_checkpoint_sha256": "b358fde3c9db517d596834caf0d2f415aea87559d4f550d928b6f4d894921cbe",
+  "candidate_checkpoint_sha256": "1aa8997b90c71c7e0fad8d17834bca9a558ab1e58f04487259106cd933370d48",
+  "per_frame": [
+    {
+      "name": "frame_0001.png",
+      "baseline_fg_l1": 0.05950172245502472,
+      "candidate_fg_l1": 0.03913425654172897,
+      "baseline_fg_psnr_db": 20.030879974365234,
+      "candidate_fg_psnr_db": 21.74048614501953,
+      "baseline_bg_alpha": 0.004082081373780966,
+      "candidate_bg_alpha": 0.00029444837127812207
+    },
+    {
+      "name": "frame_0002.png",
+      "baseline_fg_l1": 0.05624879151582718,
+      "candidate_fg_l1": 0.033320922404527664,
+      "baseline_fg_psnr_db": 20.685806274414062,
+      "candidate_fg_psnr_db": 24.097251892089844,
+      "baseline_bg_alpha": 0.0039221374318003654,
+      "candidate_bg_alpha": 0.00042745290556922555
+    },
+    {
+      "name": "frame_0003.png",
+      "baseline_fg_l1": 0.05010353773832321,
+      "candidate_fg_l1": 0.02743515931069851,
+      "baseline_fg_psnr_db": 22.085344314575195,
+      "candidate_fg_psnr_db": 26.818050384521484,
+      "baseline_bg_alpha": 0.003580605611205101,
+      "candidate_bg_alpha": 0.000374304800061509
+    },
+    {
+      "name": "frame_0004.png",
+      "baseline_fg_l1": 0.048673562705516815,
+      "candidate_fg_l1": 0.02764638513326645,
+      "baseline_fg_psnr_db": 22.254220962524414,
+      "candidate_fg_psnr_db": 26.35769271850586,
+      "baseline_bg_alpha": 0.004091817885637283,
+      "candidate_bg_alpha": 0.0003413405502215028
+    },
+    {
+      "name": "frame_0005.png",
+      "baseline_fg_l1": 0.03000464290380478,
+      "candidate_fg_l1": 0.01679828204214573,
+      "baseline_fg_psnr_db": 26.494733810424805,
+      "candidate_fg_psnr_db": 30.556442260742188,
+      "baseline_bg_alpha": 0.0024228799156844616,
+      "candidate_bg_alpha": 0.0001347637444268912
+    },
+    {
+      "name": "frame_0006.png",
+      "baseline_fg_l1": 0.03292929753661156,
+      "candidate_fg_l1": 0.017448075115680695,
+      "baseline_fg_psnr_db": 26.058156967163086,
+      "candidate_fg_psnr_db": 29.785030364990234,
+      "baseline_bg_alpha": 0.003073971252888441,
+      "candidate_bg_alpha": 0.00019161749514751136
+    },
+    {
+      "name": "frame_0007.png",
+      "baseline_fg_l1": 0.031081167981028557,
+      "candidate_fg_l1": 0.016979483887553215,
+      "baseline_fg_psnr_db": 26.56984519958496,
+      "candidate_fg_psnr_db": 30.332805633544922,
+      "baseline_bg_alpha": 0.002742060227319598,
+      "candidate_bg_alpha": 0.00015954309492371976
+    },
+    {
+      "name": "frame_0008.png",
+      "baseline_fg_l1": 0.04103092476725578,
+      "candidate_fg_l1": 0.02651660516858101,
+      "baseline_fg_psnr_db": 23.438823699951172,
+      "candidate_fg_psnr_db": 26.233684539794922,
+      "baseline_bg_alpha": 0.0033000942785292864,
+      "candidate_bg_alpha": 0.0003782874846365303
+    },
+    {
+      "name": "frame_0009.png",
+      "baseline_fg_l1": 0.04072747379541397,
+      "candidate_fg_l1": 0.024992669001221657,
+      "baseline_fg_psnr_db": 23.534549713134766,
+      "candidate_fg_psnr_db": 27.684024810791016,
+      "baseline_bg_alpha": 0.002343259984627366,
+      "candidate_bg_alpha": 0.0002837817301042378
+    },
+    {
+      "name": "frame_0010.png",
+      "baseline_fg_l1": 0.0393465980887413,
+      "candidate_fg_l1": 0.023514382541179657,
+      "baseline_fg_psnr_db": 23.720701217651367,
+      "candidate_fg_psnr_db": 26.85865020751953,
+      "baseline_bg_alpha": 0.0029326798394322395,
+      "candidate_bg_alpha": 0.0009261032100766897
+    },
+    {
+      "name": "frame_0011.png",
+      "baseline_fg_l1": 0.05123493820428848,
+      "candidate_fg_l1": 0.028795620426535606,
+      "baseline_fg_psnr_db": 20.99677848815918,
+      "candidate_fg_psnr_db": 24.724767684936523,
+      "baseline_bg_alpha": 0.007075916044414043,
+      "candidate_bg_alpha": 0.0025904960930347443
+    },
+    {
+      "name": "frame_0012.png",
+      "baseline_fg_l1": 0.06578239053487778,
+      "candidate_fg_l1": 0.03484855964779854,
+      "baseline_fg_psnr_db": 18.312368392944336,
+      "candidate_fg_psnr_db": 23.38363265991211,
+      "baseline_bg_alpha": 0.009756780229508877,
+      "candidate_bg_alpha": 0.004156072624027729
+    },
+    {
+      "name": "frame_0013.png",
+      "baseline_fg_l1": 0.05860455706715584,
+      "candidate_fg_l1": 0.03617670759558678,
+      "baseline_fg_psnr_db": 19.561595916748047,
+      "candidate_fg_psnr_db": 23.146183013916016,
+      "baseline_bg_alpha": 0.00042099456186406314,
+      "candidate_bg_alpha": 0.0
+    },
+    {
+      "name": "frame_0014.png",
+      "baseline_fg_l1": 0.0500783696770668,
+      "candidate_fg_l1": 0.03124701976776123,
+      "baseline_fg_psnr_db": 23.589431762695312,
+      "candidate_fg_psnr_db": 27.07674217224121,
+      "baseline_bg_alpha": 0.002676379634067416,
+      "candidate_bg_alpha": 0.0004469020932447165
+    },
+    {
+      "name": "frame_0015.png",
+      "baseline_fg_l1": 0.06188559904694557,
+      "candidate_fg_l1": 0.04021034389734268,
+      "baseline_fg_psnr_db": 20.895408630371094,
+      "candidate_fg_psnr_db": 23.909605026245117,
+      "baseline_bg_alpha": 0.0024163424968719482,
+      "candidate_bg_alpha": 0.00020103926362935454
+    },
+    {
+      "name": "frame_0016.png",
+      "baseline_fg_l1": 0.08173426985740662,
+      "candidate_fg_l1": 0.04440141096711159,
+      "baseline_fg_psnr_db": 17.813140869140625,
+      "candidate_fg_psnr_db": 21.604656219482422,
+      "baseline_bg_alpha": 0.0886836051940918,
+      "candidate_bg_alpha": 0.06846535950899124
+    },
+    {
+      "name": "frame_0017.png",
+      "baseline_fg_l1": 0.0831451267004013,
+      "candidate_fg_l1": 0.04836728796362877,
+      "baseline_fg_psnr_db": 18.066951751708984,
+      "candidate_fg_psnr_db": 21.22536849975586,
+      "baseline_bg_alpha": 0.007176762446761131,
+      "candidate_bg_alpha": 0.0007064330857247114
+    },
+    {
+      "name": "frame_0018.png",
+      "baseline_fg_l1": 0.07230493426322937,
+      "candidate_fg_l1": 0.03735145181417465,
+      "baseline_fg_psnr_db": 18.897720336914062,
+      "candidate_fg_psnr_db": 23.147228240966797,
+      "baseline_bg_alpha": 0.0019561543595045805,
+      "candidate_bg_alpha": 0.0002111464855261147
+    },
+    {
+      "name": "frame_0019.png",
+      "baseline_fg_l1": 0.06623807549476624,
+      "candidate_fg_l1": 0.04068963602185249,
+      "baseline_fg_psnr_db": 19.60670280456543,
+      "candidate_fg_psnr_db": 23.372058868408203,
+      "baseline_bg_alpha": 0.0006339789251796901,
+      "candidate_bg_alpha": 8.426456770393997e-05
+    },
+    {
+      "name": "frame_0020.png",
+      "baseline_fg_l1": 0.041061125695705414,
+      "candidate_fg_l1": 0.019083775579929352,
+      "baseline_fg_psnr_db": 22.317737579345703,
+      "candidate_fg_psnr_db": 28.04421615600586,
+      "baseline_bg_alpha": 0.002071469323709607,
+      "candidate_bg_alpha": 7.024639489827678e-05
+    },
+    {
+      "name": "frame_0021.png",
+      "baseline_fg_l1": 0.06923060119152069,
+      "candidate_fg_l1": 0.04651203751564026,
+      "baseline_fg_psnr_db": 19.973012924194336,
+      "candidate_fg_psnr_db": 23.40750503540039,
+      "baseline_bg_alpha": 0.0005430360324680805,
+      "candidate_bg_alpha": 6.471470260294154e-05
+    },
+    {
+      "name": "frame_0022.png",
+      "baseline_fg_l1": 0.09294762462377548,
+      "candidate_fg_l1": 0.06338367611169815,
+      "baseline_fg_psnr_db": 17.75600814819336,
+      "candidate_fg_psnr_db": 20.179126739501953,
+      "baseline_bg_alpha": 0.0018605098593980074,
+      "candidate_bg_alpha": 0.00036523412563838065
+    },
+    {
+      "name": "frame_0023.png",
+      "baseline_fg_l1": 0.062450066208839417,
+      "candidate_fg_l1": 0.03308440372347832,
+      "baseline_fg_psnr_db": 19.770263671875,
+      "candidate_fg_psnr_db": 25.081218719482422,
+      "baseline_bg_alpha": 0.0012629763223230839,
+      "candidate_bg_alpha": 0.00010719665442593396
+    },
+    {
+      "name": "frame_0024.png",
+      "baseline_fg_l1": 0.046869028359651566,
+      "candidate_fg_l1": 0.031073668971657753,
+      "baseline_fg_psnr_db": 22.493593215942383,
+      "candidate_fg_psnr_db": 24.62985610961914,
+      "baseline_bg_alpha": 0.0026672587264329195,
+      "candidate_bg_alpha": 0.00028732421924360096
+    },
+    {
+      "name": "frame_0025.png",
+      "baseline_fg_l1": 0.07642390578985214,
+      "candidate_fg_l1": 0.04330480843782425,
+      "baseline_fg_psnr_db": 19.311506271362305,
+      "candidate_fg_psnr_db": 23.880136489868164,
+      "baseline_bg_alpha": 0.0029638835694640875,
+      "candidate_bg_alpha": 0.0002565862669143826
+    },
+    {
+      "name": "frame_0026.png",
+      "baseline_fg_l1": 0.09484843909740448,
+      "candidate_fg_l1": 0.06974922120571136,
+      "baseline_fg_psnr_db": 16.482389450073242,
+      "candidate_fg_psnr_db": 18.282634735107422,
+      "baseline_bg_alpha": 0.0022919385228306055,
+      "candidate_bg_alpha": 0.0006298251100815833
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yogs"
+version = "0.1.0"
+description = "YOLO-segmented object-centric 3D/2D Gaussian Splatting reconstruction from calibrated monocular RGB"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "numpy>=1.24,<3",
+    "opencv-python>=4.9,<5",
+    "scipy>=1.11,<2",
+    "pycolmap==3.12.6",
+    "torch==2.7.1",
+    "gsplat==1.5.3",
+    "ninja>=1.11",
+]
+
+[project.optional-dependencies]
+segmentation = ["ultralytics>=8.3,<9", "torchvision==0.22.1"]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+yogs = "segment_gaussian.cli:main"
+sg-reconstruct = "segment_gaussian.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "images": "../data/jar_frames",
+  "mask_manifest": "../data/segmentation/jar/manifest.json",
+  "calibration": "../metadata/calibration_usb_20261122_181008.json",
+  "output": "../outputs/jar_512",
+  "preparation": {
+    "boundary_px": 8,
+    "unknown_policy": {
+      "mode": "silhouette",
+      "padding_px": 16
+    },
+    "policy_overrides": {
+      "frame_0013.png": {
+        "mode": "bbox",
+        "padding_px": 96
+      }
+    }
+  },
+  "sfm": {
+    "threads": 8,
+    "min_registered_fraction": 1.0,
+    "min_object_seeds": 32,
+    "settings": {
+      "peak_threshold": 0.002,
+      "max_num_features": 12000,
+      "domain_size_pooling": true,
+      "guided_matching": true,
+      "multiple_models": false,
+      "init_min_num_inliers": 50,
+      "init_min_tri_angle": 4,
+      "abs_pose_min_num_inliers": 30,
+      "abs_pose_min_inlier_ratio": 0.3,
+      "abs_pose_max_error": 4,
+      "max_reg_trials": 10,
+      "local_ba_min_tri_angle": 2,
+      "ignore_two_view_tracks": false,
+      "max_transitivity": 3,
+      "complete_max_transitivity": 8,
+      "re_max_trials": 3
+    },
+    "registration_retry": {
+      "min_num_inliers": 15,
+      "min_inlier_ratio": 0.3,
+      "max_error": 4
+    }
+  },
+  "training": {
+    "renderer": "torch_reference",
+    "config": "training/reference.json"
+  },
+  "inspection": {
+    "interpolation_frames": 16
+  }
+}

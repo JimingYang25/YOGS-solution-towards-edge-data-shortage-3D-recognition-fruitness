@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "backend": "yolo",
+  "checkpoint": "../../../models/yolo11n-seg.pt",
+  "checkpoint_sha256": "55ed65c56c91713d23e8402371c6c49a6fd84f257f7dce452e8d70e41dcbe152",
+  "experimental_only": true,
+  "approved_for_reconstruction": false,
+  "frames": [
+    {
+      "source_name": "frame_0001.png",
+      "source_rgb_sha256": "450a1fa79533887e45cbe50f20e689439dd79d869b52519ee15effaee66b24f2",
+      "mask": "masks/frame_0001.png",
+      "mask_sha256": "260690b9deebc38a09ec9610d19e1f57c434a60a59e8cb80dae83960e6ccc758",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0001_frame_0001_candidate_01.png",
+        "raw_mask_sha256": "260690b9deebc38a09ec9610d19e1f57c434a60a59e8cb80dae83960e6ccc758",
+        "candidate": 1,
+        "class": "cup",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0002.png",
+      "source_rgb_sha256": "2e2e48a9e65873b5e6cff09a4bc18b450ca83e78c14c572f55668d2db5d185f0",
+      "mask": "masks/frame_0002.png",
+      "mask_sha256": "1937fa83e51712b9ca11069c42d9abb24e9d3145935e0adcabc80bf70fc42d9d",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0002_frame_0002_candidate_01.png",
+        "raw_mask_sha256": "1937fa83e51712b9ca11069c42d9abb24e9d3145935e0adcabc80bf70fc42d9d",
+        "candidate": 1,
+        "class": "cup",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0003.png",
+      "source_rgb_sha256": "cd818862ecb9e341e9598baf3fafa182529e17f2b21bcfa0a3dc9afa863cd5b4",
+      "mask": "masks/frame_0003.png",
+      "mask_sha256": "6397efdf65009e458751d5969bfad4508ed9b910dd9460393e2e29df778a75ca",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0003_frame_0003_candidate_01.png",
+        "raw_mask_sha256": "6397efdf65009e458751d5969bfad4508ed9b910dd9460393e2e29df778a75ca",
+        "candidate": 1,
+        "class": "cup",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0004.png",
+      "source_rgb_sha256": "5f43b8e270f87cc7f4d423ea1391595a8d335e0e316c748df90fc2d56d3a08f5",
+      "mask": "masks/frame_0004.png",
+      "mask_sha256": "ddd0bbec2fa586995fb7b9483cffcb92873d4c41c59324605bd96f6893e8473a",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0004_frame_0004_candidate_00.png",
+        "raw_mask_sha256": "ddd0bbec2fa586995fb7b9483cffcb92873d4c41c59324605bd96f6893e8473a",
+        "candidate": 0,
+        "class": "cup",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0005.png",
+      "source_rgb_sha256": "d0ef8f910b6394e1c6c61518706542a1c8ceb87621aaee270f3ea9283af81bba",
+      "mask": "masks/frame_0005.png",
+      "mask_sha256": "d2b9ade5f3102eedf67e1c74a91da690c89077b087b6a594eb1a2d152b34f169",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0005_frame_0005_candidate_06.png",
+        "raw_mask_sha256": "d2b9ade5f3102eedf67e1c74a91da690c89077b087b6a594eb1a2d152b34f169",
+        "candidate": 6,
+        "class": "mouse",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0006.png",
+      "source_rgb_sha256": "273e460f5cbe10d0f52f4484bc3f73fc135f4c2f3a33021eab05c6c172cdff00",
+      "mask": "masks/frame_0006.png",
+      "mask_sha256": "e64d70a33cd29bc975fc5654d359ece8a741c67a84d6793bdf011a627aed7dcf",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0006_frame_0006_candidate_04.png",
+        "raw_mask_sha256": "e64d70a33cd29bc975fc5654d359ece8a741c67a84d6793bdf011a627aed7dcf",
+        "candidate": 4,
+        "class": "bottle",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0007.png",
+      "source_rgb_sha256": "27e99d506f7f53258f3954cead5f57dcf297f62bd065ab068e7f80d1250170e5",
+      "mask": "masks/frame_0007.png",
+      "mask_sha256": "9e2ab695abe9fc7daf09996336ef321d8f9df4599dba5bcfc4a46851082a152e",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0007_frame_0007_candidate_01.png",
+        "raw_mask_sha256": "9e2ab695abe9fc7daf09996336ef321d8f9df4599dba5bcfc4a46851082a152e",
+        "candidate": 1,
+        "class": "mouse",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0008.png",
+      "source_rgb_sha256": "ce40acb08060ee5532f81b54edeb9e529f5edad0666951901d13eef7b072fa40",
+      "mask": "masks/frame_0008.png",
+      "mask_sha256": "20c5469c056f84ce390f3135a7a89998366ec5b25f80159d012253abe3c2ffd6",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0008_frame_0008_candidate_04.png",
+        "raw_mask_sha256": "20c5469c056f84ce390f3135a7a89998366ec5b25f80159d012253abe3c2ffd6",
+        "candidate": 4,
+        "class": "remote",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0009.png",
+      "source_rgb_sha256": "227bf662a07b6639cc755345393da9ac9e2633ea1ee211c28d11941476a40fa3",
+      "mask": "masks/frame_0009.png",
+      "mask_sha256": "bb189cb6788ed3d95c3d349601ca925d656a1cebb9e34db2d7dff3d57eb5751a",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0009_frame_0009_candidate_00.png",
+        "raw_mask_sha256": "bb189cb6788ed3d95c3d349601ca925d656a1cebb9e34db2d7dff3d57eb5751a",
+        "candidate": 0,
+        "class": "bottle",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0010.png",
+      "source_rgb_sha256": "927a14a2e5b3277abd685bd1643b9a3ad769a974741f04a43fdb2688c7dbddfb",
+      "mask": "masks/frame_0010.png",
+      "mask_sha256": "de66df2ae3d6d22834e915110a5b3ac56a1732b2492beb193b8c9c88b4d904e8",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0010_frame_0010_candidate_00.png",
+        "raw_mask_sha256": "de66df2ae3d6d22834e915110a5b3ac56a1732b2492beb193b8c9c88b4d904e8",
+        "candidate": 0,
+        "class": "bottle",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0011.png",
+      "source_rgb_sha256": "2b83977bc869ff212d886012100edfc3fa5883524a77bd400e110e3a1daf1bec",
+      "mask": "masks/frame_0011.png",
+      "mask_sha256": "2746ec6255709ae0f9a9f9a104cbd8a0b211f55f0a689201e23e223b93a86ca9",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0011_frame_0011_candidate_03.png",
+        "raw_mask_sha256": "2746ec6255709ae0f9a9f9a104cbd8a0b211f55f0a689201e23e223b93a86ca9",
+        "candidate": 3,
+        "class": "bottle",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0012.png",
+      "source_rgb_sha256": "ca5ac1d62649c8891fcfecd43087c163f80748292e61a0ade97ddb40f1b31d41",
+      "mask": "masks/frame_0012.png",
+      "mask_sha256": "fb4851d2f10233569da95d6834321c89ade1345ebee84139e083e473a0f7d69c",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0012_frame_0012_candidate_00.png",
+        "raw_mask_sha256": "aea2f0ae56f72828b84cd2739e3ca83671953c0ea30e535fc650e2fb6d9bb0b5",
+        "candidate": 0,
+        "class": "vase",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0013.png",
+      "source_rgb_sha256": "cf369def21dd80dc0d8cf294dd25b918a448bf986e1238455e142cbf94de6395",
+      "mask": "masks/frame_0013.png",
+      "mask_sha256": "d05b9d4476923bc59b11b6f6c74c2adfc245d643b0d2c484461ccfda48a60a1d",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0013_frame_0013_candidate_00.png",
+        "raw_mask_sha256": "d05b9d4476923bc59b11b6f6c74c2adfc245d643b0d2c484461ccfda48a60a1d",
+        "candidate": 0,
+        "class": "cup",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0014.png",
+      "source_rgb_sha256": "41a39aff8a9c69af8f6e709aef6a4f1985168e581f7a0bf47ec5c51948a24c03",
+      "mask": "masks/frame_0014.png",
+      "mask_sha256": "23e3bab227816fac22f0cd91a411e574b36793207621fe798f8ce4a56e7c9889",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0014_frame_0014_candidate_00.png",
+        "raw_mask_sha256": "23e3bab227816fac22f0cd91a411e574b36793207621fe798f8ce4a56e7c9889",
+        "candidate": 0,
+        "class": "bottle",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0015.png",
+      "source_rgb_sha256": "4c67299f015fdaa97203222498fa9353151839839cb282d892f372de3a9708f4",
+      "mask": "masks/frame_0015.png",
+      "mask_sha256": "59b67cae7d68aab016a9448768bc029b5179239f8bcca59d18cc97edb216f88d",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0015_frame_0015_candidate_00.png",
+        "raw_mask_sha256": "59b67cae7d68aab016a9448768bc029b5179239f8bcca59d18cc97edb216f88d",
+        "candidate": 0,
+        "class": "cup",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0016.png",
+      "source_rgb_sha256": "7655dce0c385336c915f568fdf2cedc0f07915c490d6aa5f51544b593335fc44",
+      "mask": "masks/frame_0016.png",
+      "mask_sha256": "8ec0c5f1b66c05f01d0a6d50ea6e4a8b2190a96e9374e788384c499f6157dbde",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0016_frame_0016_candidate_04.png",
+        "raw_mask_sha256": "7609a148a3177c314f9460542125c94d5142dc06acdcbd767bff4eb0aa89afce",
+        "candidate": 4,
+        "class": "cup",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0017.png",
+      "source_rgb_sha256": "69c8f53e86192147c8db00af0cbaafeec78188a2bc448d309c72df1138e6fc57",
+      "mask": "masks/frame_0017.png",
+      "mask_sha256": "49efe3a998dcc138b5a1ac0e613411ae508a9d122bec6f2bdd289f9cf1293cf4",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0017_frame_0017_candidate_01.png",
+        "raw_mask_sha256": "5a91365b8b8fa35d91d634984e1f7ca3af0de64c70982b606dfbd9b80f08cbd1",
+        "candidate": 1,
+        "class": "cup",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0018.png",
+      "source_rgb_sha256": "2648f73f3c9db14309d4b0fc301cf909ab2a511c0b923c031936c20e5ab6667c",
+      "mask": "masks/frame_0018.png",
+      "mask_sha256": "017beb8e475cbd12016a2430c9f8be64b3e702b401be403990c12c352505af73",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0018_frame_0018_candidate_03.png",
+        "raw_mask_sha256": "017beb8e475cbd12016a2430c9f8be64b3e702b401be403990c12c352505af73",
+        "candidate": 3,
+        "class": "cup",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0019.png",
+      "source_rgb_sha256": "12e59b9387a6d29ffac7b8e62a5c3bc6684bd032e965ddb6c0f4115341b782a8",
+      "mask": "masks/frame_0019.png",
+      "mask_sha256": "52d71e902911f3366e4f1f9a16c4aa7d5f7fae2cbcf0c6e6ac6c20b6fb1dfd11",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0019_frame_0019_candidate_02.png",
+        "raw_mask_sha256": "52d71e902911f3366e4f1f9a16c4aa7d5f7fae2cbcf0c6e6ac6c20b6fb1dfd11",
+        "candidate": 2,
+        "class": "bottle",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0020.png",
+      "source_rgb_sha256": "46d9fefbbfc25f1cadf65bf35750979810977287db959e212f9d2783cab114db",
+      "mask": "masks/frame_0020.png",
+      "mask_sha256": "7839f205a8b7a716a37c68068141fc886c0499eb5bff35d84c1064c32cb7a561",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0020_frame_0020_candidate_03.png",
+        "raw_mask_sha256": "7839f205a8b7a716a37c68068141fc886c0499eb5bff35d84c1064c32cb7a561",
+        "candidate": 3,
+        "class": "mouse",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0021.png",
+      "source_rgb_sha256": "eb0403657bd43e36da4b2f53f403da8a9594a323d2ea076bbdf1586e69adf446",
+      "mask": "masks/frame_0021.png",
+      "mask_sha256": "55e7310781087f326241bc9358d026e954cde220b0dbd061cf4e17ff41baaf20",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0021_frame_0021_candidate_05.png",
+        "raw_mask_sha256": "55e7310781087f326241bc9358d026e954cde220b0dbd061cf4e17ff41baaf20",
+        "candidate": 5,
+        "class": "cup",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0022.png",
+      "source_rgb_sha256": "4634840fb4e64d0ac5df2fff8eb87739a8c06244cc2e9975dd75a6f543e6ebe8",
+      "mask": "masks/frame_0022.png",
+      "mask_sha256": "00a7eb9c5fb4e34589dd7808b86edf59246309c3d643e394626ea2a92c96e67b",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0022_frame_0022_candidate_04.png",
+        "raw_mask_sha256": "00a7eb9c5fb4e34589dd7808b86edf59246309c3d643e394626ea2a92c96e67b",
+        "candidate": 4,
+        "class": "cup",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0023.png",
+      "source_rgb_sha256": "a52e0b55edeecfed5d5ac94810c08ab6c70ef2c3a5535a8217af26d3157a4994",
+      "mask": "masks/frame_0023.png",
+      "mask_sha256": "a6807e5a7b7217d1b4b7b1c7023fdd812d23371cf2540875e34a73e3daf9e8e6",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0023_full_960_02.png",
+        "raw_mask_sha256": "b7601ecfdc11e5676f442c9246eddbab383f3432de8ddcdde2e00b6c8c3f2a28",
+        "candidate": "full_960_02",
+        "class": "cup",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "New same-checkpoint full-image YOLO imgsz960 candidate; identity visually inspected",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0024.png",
+      "source_rgb_sha256": "9b2b7ba82306a1e392bab4b777c34d23e06af738e7eaeefc6d7a059e611eede9",
+      "mask": "masks/frame_0024.png",
+      "mask_sha256": "c72aa9390915e8f2a93bc8b179726209d5c1a2963909905310d898047d10b613",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0024_frame_0024_candidate_00.png",
+        "raw_mask_sha256": "c72aa9390915e8f2a93bc8b179726209d5c1a2963909905310d898047d10b613",
+        "candidate": 0,
+        "class": "bottle",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0025.png",
+      "source_rgb_sha256": "34b4d7b3ff04d939ff356cd6f37bfc6c7e8ce338f17a90070decf58ead37b598",
+      "mask": "masks/frame_0025.png",
+      "mask_sha256": "75b454245a582c6d870059595b6fdc3b97813e4e52fa28e6d8760bd7054751ee",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0025_frame_0025_candidate_04.png",
+        "raw_mask_sha256": "75b454245a582c6d870059595b6fdc3b97813e4e52fa28e6d8760bd7054751ee",
+        "candidate": 4,
+        "class": "cup",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    },
+    {
+      "source_name": "frame_0026.png",
+      "source_rgb_sha256": "e54da0084eea067444b7ffa40ad76014f01d524358a2c11efe7db1b274fc716b",
+      "mask": "masks/frame_0026.png",
+      "mask_sha256": "7da22933be19a2e336fa5d52257518fed3e452d89a9e035d07d6c7bac6569182",
+      "provenance": {
+        "raw_mask": "raw_candidates/frame_0026_frame_0026_candidate_04.png",
+        "raw_mask_sha256": "7da22933be19a2e336fa5d52257518fed3e452d89a9e035d07d6c7bac6569182",
+        "candidate": 4,
+        "class": "bottle",
+        "postprocess": "largest connected component only; no instance union; erode8 in prepare",
+        "identity_review": "Appearance-ranked cached YOLO candidate; identity visually inspected in full-sequence sheet",
+        "boundary_approved": false
+      }
+    }
+  ]
+}

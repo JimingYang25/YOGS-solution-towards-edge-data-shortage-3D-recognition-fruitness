@@ -1,0 +1,9 @@
+# YOLO candidate features
+
+`segment_gaussian.tools.yolo_features` caches and associates candidate instances using the existing YOLO segmentation checkpoint. It adds no learned segmentation model and makes no per-frame manual boxes.
+
+The cache records masks, source/model hashes and 512-dimensional masked YOLO backbone descriptors from blocks 4, 6 and 8. Candidates can match the same target despite changing COCO labels. Association compares a reviewed anchor/reference against each candidate, combining appearance with ORB patch correspondence and homography evidence. The geometry test requires full patch containment, at least eight descriptor matches and at least six homography inliers. Default similarity/margin thresholds are 0.85/0.03. Appearance and geometry must be supported by the same reference. Candidate unions and automatic reference updates are disabled.
+
+Run `python -m segment_gaussian.tools.yolo_features cache --images INPUT --model models/yolo11n-seg.pt --output NEW_CACHE`, inspect the candidate overlays, then run `associate --cache NEW_CACHE --anchor FILENAME:ID --output NEW_ASSOCIATION`. `refresh-local --cache CACHE --output NEW_CACHE` rebuilds local ORB evidence without YOLO inference. Use `--help` for additional reviewed references and abstention thresholds.
+
+These are diagnostic identity proposals, not automatically approved reconstruction masks. The retained jar selection records explicit experimental identity review, including candidates that did not pass the older automatic ORB admission gates. Selected masks, their raw candidates and hashes are stored under `data/segmentation/jar`; mask provenance is independent of deleted experiment outputs. Frame 13 misses the lid and frame 16 has weaker geometry/boundary consistency. Keep uncertainty in the validity masks rather than treating uncertain areas as certain background.

@@ -1,0 +1,413 @@
+{
+  "status": "calibrated_session_cross_validated_and_visually_reviewed",
+  "source_session": "D:\\Desktop\\projects\\segment_gaussian\\data\\usb_captures\\session_20261122_181008_266864",
+  "source_session_sha256": "a7cebadf9ecd610b03ead20542ee733b39f4b8cf5039d5b656273ed515912f91",
+  "camera_index": 0,
+  "camera_backend": "dshow",
+  "image_size_px": [
+    640,
+    480
+  ],
+  "checkerboard_inner_corners": [
+    9,
+    6
+  ],
+  "square_size_mm": null,
+  "board_coordinate_unit": "one square; physical square size not supplied",
+  "model": "OpenCV pinhole radial2",
+  "camera_matrix": [
+    [
+      364.6215105140544,
+      0.0,
+      335.91806976529415
+    ],
+    [
+      0.0,
+      364.82290135707973,
+      211.42870137666281
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_coefficient_order": [
+    "k1",
+    "k2",
+    "p1",
+    "p2",
+    "k3"
+  ],
+  "distortion_coefficients": [
+    0.06507361185137213,
+    -0.0750539341960638,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "source_frame_count": 33,
+  "used_frame_count": 23,
+  "detection_failed": [
+    "frame_0004.png",
+    "frame_0015.png",
+    "frame_0016.png",
+    "frame_0017.png",
+    "frame_0023.png",
+    "frame_0024.png",
+    "frame_0027.png",
+    "frame_0028.png",
+    "frame_0029.png",
+    "frame_0031.png"
+  ],
+  "fit_reprojection_rms_px": 0.27410980614859665,
+  "blocked_5fold_heldout_rms_px": 0.2807657210465611,
+  "intrinsic_standard_deviation": {
+    "fx_px": 0.37255850450372857,
+    "fy_px": 0.384942182117381,
+    "cx_px": 0.18634733942666645,
+    "cy_px": 0.3290522218765608
+  },
+  "corner_bounds_px": {
+    "min": [
+      76.6347885131836,
+      38.5593376159668
+    ],
+    "max": [
+      570.5277099609375,
+      427.7387390136719
+    ]
+  },
+  "maximum_board_normal_separation_degrees": 103.01624080965313,
+  "per_view": [
+    {
+      "name": "frame_0001.png",
+      "rms_px": 0.14736335402881204,
+      "rotation_vector": [
+        -0.6323390277486077,
+        -0.0911857022347623,
+        -0.003679036170959945
+      ],
+      "translation_in_squares": [
+        -3.340199175847185,
+        -0.601579385288809,
+        15.704829465744538
+      ]
+    },
+    {
+      "name": "frame_0002.png",
+      "rms_px": 0.3022156449636933,
+      "rotation_vector": [
+        -0.9956986777660917,
+        0.08450035618290634,
+        -0.36926811140320087
+      ],
+      "translation_in_squares": [
+        -3.085478354523509,
+        2.7286265733756676,
+        13.829271204292114
+      ]
+    },
+    {
+      "name": "frame_0003.png",
+      "rms_px": 0.19362514690853305,
+      "rotation_vector": [
+        -0.9629468879776499,
+        0.07636716199149104,
+        -0.6774165816931964
+      ],
+      "translation_in_squares": [
+        -3.4659160789310794,
+        1.7267630598450032,
+        14.525609639028506
+      ]
+    },
+    {
+      "name": "frame_0005.png",
+      "rms_px": 0.24351146456592587,
+      "rotation_vector": [
+        -0.6370752645910304,
+        0.17337974428843297,
+        0.2886591501691686
+      ],
+      "translation_in_squares": [
+        -1.401443786361183,
+        -2.786708234070771,
+        12.415953710458442
+      ]
+    },
+    {
+      "name": "frame_0006.png",
+      "rms_px": 0.1675739802563941,
+      "rotation_vector": [
+        -0.7197747244511937,
+        0.33991485421319156,
+        0.8034794909096399
+      ],
+      "translation_in_squares": [
+        2.297532362076653,
+        -3.4772137066460638,
+        16.35950694008187
+      ]
+    },
+    {
+      "name": "frame_0007.png",
+      "rms_px": 0.24401298693115114,
+      "rotation_vector": [
+        0.5937225308745685,
+        -1.2254241498654745,
+        -2.435190328782029
+      ],
+      "translation_in_squares": [
+        2.042861351920087,
+        5.43679056810656,
+        12.664213038879597
+      ]
+    },
+    {
+      "name": "frame_0008.png",
+      "rms_px": 0.2541450471735261,
+      "rotation_vector": [
+        -0.8995892322736923,
+        1.2725759084027273,
+        2.6576410114472147
+      ],
+      "translation_in_squares": [
+        1.312549903152734,
+        4.098291440214789,
+        11.787036411871279
+      ]
+    },
+    {
+      "name": "frame_0009.png",
+      "rms_px": 0.21170061949249364,
+      "rotation_vector": [
+        0.6044560111753378,
+        -1.118724460737607,
+        -2.3534756935460233
+      ],
+      "translation_in_squares": [
+        0.7610312499342904,
+        5.816028989450937,
+        10.89608060659031
+      ]
+    },
+    {
+      "name": "frame_0010.png",
+      "rms_px": 0.21112623606328657,
+      "rotation_vector": [
+        0.5437357405008124,
+        -1.110299231593128,
+        -2.0769251861016094
+      ],
+      "translation_in_squares": [
+        -0.8001678087045413,
+        5.348847763075974,
+        10.066083601222111
+      ]
+    },
+    {
+      "name": "frame_0011.png",
+      "rms_px": 0.2092784475830433,
+      "rotation_vector": [
+        0.2960340136865363,
+        -1.0795542863675218,
+        -1.852572214859406
+      ],
+      "translation_in_squares": [
+        -0.8645233401868812,
+        5.050876746908695,
+        8.63493535186747
+      ]
+    },
+    {
+      "name": "frame_0012.png",
+      "rms_px": 0.17322077289827767,
+      "rotation_vector": [
+        0.13266434508212158,
+        -0.8743096041978329,
+        -2.060427162639229
+      ],
+      "translation_in_squares": [
+        1.1293178407105846,
+        7.518011799819029,
+        13.469297754529952
+      ]
+    },
+    {
+      "name": "frame_0013.png",
+      "rms_px": 0.11773077601674403,
+      "rotation_vector": [
+        0.16375059813546533,
+        -1.1014156143672285,
+        -2.2557005743319745
+      ],
+      "translation_in_squares": [
+        5.917005820751417,
+        4.337816076669202,
+        16.117693632203682
+      ]
+    },
+    {
+      "name": "frame_0014.png",
+      "rms_px": 0.18135219677454895,
+      "rotation_vector": [
+        0.20184960053677964,
+        -1.2654607488740917,
+        -2.1199025844044326
+      ],
+      "translation_in_squares": [
+        5.415921540819001,
+        6.217246439806407,
+        14.712850562821869
+      ]
+    },
+    {
+      "name": "frame_0018.png",
+      "rms_px": 0.17808839484923278,
+      "rotation_vector": [
+        -0.2548433849191254,
+        -1.126997383022167,
+        -1.6121724776066737
+      ],
+      "translation_in_squares": [
+        -5.8247357700946365,
+        0.9301379327458018,
+        11.43389893155536
+      ]
+    },
+    {
+      "name": "frame_0019.png",
+      "rms_px": 0.3397056575203099,
+      "rotation_vector": [
+        -0.37342093724382486,
+        -1.0415149731878652,
+        -1.538604489344519
+      ],
+      "translation_in_squares": [
+        -7.313729768069941,
+        1.251723828675648,
+        11.865518704742657
+      ]
+    },
+    {
+      "name": "frame_0020.png",
+      "rms_px": 0.46971297504110765,
+      "rotation_vector": [
+        -0.9152432560528401,
+        -0.5725545363822115,
+        -1.1983209147429088
+      ],
+      "translation_in_squares": [
+        -4.37401892306667,
+        2.715624164041811,
+        13.131149929832844
+      ]
+    },
+    {
+      "name": "frame_0021.png",
+      "rms_px": 0.6050793259243774,
+      "rotation_vector": [
+        -1.0637586670792776,
+        -0.3109997849233415,
+        -1.088629026051109
+      ],
+      "translation_in_squares": [
+        -3.7800431200989246,
+        3.981110729858573,
+        13.917473551216222
+      ]
+    },
+    {
+      "name": "frame_0022.png",
+      "rms_px": 0.22395356856744286,
+      "rotation_vector": [
+        -1.0307574505315904,
+        -0.09301639065348358,
+        -0.92510167340596
+      ],
+      "translation_in_squares": [
+        -4.236515784870871,
+        4.973922678227857,
+        14.568859266045868
+      ]
+    },
+    {
+      "name": "frame_0025.png",
+      "rms_px": 0.3886074015250849,
+      "rotation_vector": [
+        -0.4880442095059631,
+        0.8284595763301895,
+        -1.852324943005624
+      ],
+      "translation_in_squares": [
+        5.145737351557804,
+        2.5876821712754845,
+        16.761084935462463
+      ]
+    },
+    {
+      "name": "frame_0026.png",
+      "rms_px": 0.26091448061495587,
+      "rotation_vector": [
+        -0.3761249436991194,
+        0.4423078236242428,
+        -1.1955273230194619
+      ],
+      "translation_in_squares": [
+        -4.901165014632642,
+        4.893427821966073,
+        14.418022672389743
+      ]
+    },
+    {
+      "name": "frame_0030.png",
+      "rms_px": 0.07958828982496331,
+      "rotation_vector": [
+        -1.0774919316799898,
+        0.04401538097946583,
+        -0.8493420887999212
+      ],
+      "translation_in_squares": [
+        -6.1764204068617445,
+        8.263276748512228,
+        21.158458096223
+      ]
+    },
+    {
+      "name": "frame_0032.png",
+      "rms_px": 0.2679704635225269,
+      "rotation_vector": [
+        -0.7584877955457582,
+        -0.13224791715369136,
+        -1.1009926962837777
+      ],
+      "translation_in_squares": [
+        -2.6793181465407105,
+        3.125300608100867,
+        23.23307276298225
+      ]
+    },
+    {
+      "name": "frame_0033.png",
+      "rms_px": 0.2736429850569771,
+      "rotation_vector": [
+        -0.649758364397283,
+        -0.2158426439883476,
+        -1.156664173982296
+      ],
+      "translation_in_squares": [
+        -2.9912971520558935,
+        4.424963344338639,
+        18.7954772843448
+      ]
+    }
+  ],
+  "image_processing": "Raw640x480; camera matrix uses OpenCV integer pixel centers; no geometric +0.5 shift here",
+  "limitations": [
+    "Screen-displayed planar target; reflections or display distortion can bias corners",
+    "Physical square size unknown; intrinsic estimates remain in pixels",
+    "Focus/zoom stability not recorded by capture metadata",
+    "Accuracy outside observed corner coverage is not directly validated"
+  ]
+}

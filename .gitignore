@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.test_work/
+outputs/
+*.db-wal
+*.db-shm
+optix7cache.db
+build/
+dist/
+*.egg-info/

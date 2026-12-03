@@ -1,0 +1,102 @@
+{
+  "benchmark": "Red-can controlled object-centric Gaussian reconstruction ablations",
+  "protocol": {
+    "clip_frames": 572,
+    "tracking_sampled_frames": 301,
+    "map0_registered_poses": 189,
+    "map0_median_reproj_px": 1.245,
+    "train_views": [34, 54, 86, 124, 155, 206, 246, 286],
+    "reserved_views": [164, 232],
+    "camera_direction_spread_deg": 109.809,
+    "object_seeds": 131,
+    "iterations": 2600,
+    "primitives": 4096,
+    "updates_per_training_view": 325,
+    "conditional_evaluation_note": "All-RGB SfM includes reserved RGB frames; conditional rendering evaluation under identical frozen camera poses, intrinsics, seeds, and YOLO masks."
+  },
+  "orbslam3_guidance_latency_ms": {
+    "native_call_median_bottle": 7.38,
+    "native_call_median_redcan": 7.66,
+    "worker_arrival_to_result_median_bottle": 10.34,
+    "worker_arrival_to_result_p95_bottle": 14.47,
+    "worker_arrival_to_result_median_redcan": 9.38,
+    "worker_arrival_to_result_p95_redcan": 12.86
+  },
+  "variants": {
+    "3dgs_tiled_4096": {
+      "renderer": "segment_gaussian.tiled_renderer.render_cloud_tiled",
+      "train": {
+        "fg_l1": 0.014732676558196545,
+        "fg_psnr_db": 31.27627182006836,
+        "bg_alpha_mean": 8.432508280264983e-05,
+        "exterior_opacity_mass": 0.18915481679141521,
+        "alpha_iou_05": 0.7394663752045125
+      },
+      "reserved": {
+        "fg_l1": 0.03778834454715252,
+        "fg_psnr_db": 23.653239250183105,
+        "bg_alpha_mean": 2.2106417532086198e-06,
+        "exterior_opacity_mass": 0.1987864226102829,
+        "alpha_iou_05": 0.7145289165142453
+      },
+      "elapsed_s": 401.57,
+      "ply_asset": "redcan_3dgs.ply"
+    },
+    "2dgs_surfels_4096": {
+      "renderer": "segment_gaussian.surfel_renderer.render_surfels",
+      "train": {
+        "fg_l1": 0.0202626280952245,
+        "fg_psnr_db": 28.656580686569214,
+        "bg_alpha_mean": 2.9765304333295717e-05,
+        "exterior_opacity_mass": 0.14710577856749296,
+        "alpha_iou_05": 0.7791884898660839
+      },
+      "reserved": {
+        "fg_l1": 0.03555785398930311,
+        "fg_psnr_db": 24.535090446472168,
+        "bg_alpha_mean": 5.749622573603119e-07,
+        "exterior_opacity_mass": 0.18348556756973267,
+        "alpha_iou_05": 0.7257586957988669
+      },
+      "reserved_vs_3dgs": {
+        "relative_l1_reduction_percent": 5.902588707124198,
+        "psnr_gain_db": 0.8818511962890625,
+        "exterior_opacity_reduction_percentage_points": 1.5300855040550232,
+        "alpha_iou_increase": 0.011229779284621544
+      },
+      "elapsed_s": 2157.167403599946,
+      "peak_torch_allocated_bytes": 371037184,
+      "ply_asset": "redcan_2dgs_disks.ply"
+    },
+    "2dgs_depth_prior_4096": {
+      "renderer": "segment_gaussian.surfel_renderer.render_surfels",
+      "depth_prior": "Depth Anything V2 Small (training-only affine aligned, weight=0.05 after step 260)",
+      "depth_admitted_views": [34, 155, 206, 286],
+      "reserved": {
+        "fg_l1": 0.03585084341466427,
+        "fg_psnr_db": 24.542945861816406,
+        "exterior_opacity_mass": 0.16175823658704758,
+        "alpha_iou_05": 0.748501408720232
+      },
+      "reserved_vs_2dgs": {
+        "l1_increase_percent": 0.8239794939517431,
+        "psnr_gain_db": 0.007855415344238281,
+        "exterior_opacity_reduction_percentage_points": 2.172733098268509,
+        "alpha_iou_increase": 0.022742712921365094
+      },
+      "elapsed_s": 2454.097933699959,
+      "ply_asset": "redcan_2dgs_depth.ply"
+    }
+  },
+  "acceptance": {
+    "clean_object_accepted": false,
+    "fused_surface_accepted": false,
+    "promote_depth_to_default": false,
+    "known_failure_modes": [
+      "Degree-0 view-independent RGB cannot physically model specular metal lid highlights, inducing lid floaters.",
+      "YOLO unknown boundary band (+/- dilation) leaves contour edges weakly supervised.",
+      "109.81 deg single-side coverage leaves rear/grazing-angle geometry unconstrained.",
+      "Exported depth-patch meshes are per-view surfaces (17,514 vertices / 18,351 faces), not a fused watertight mesh."
+    ]
+  }
+}
