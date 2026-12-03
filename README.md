@@ -8,7 +8,6 @@
 [![Renderers](https://img.shields.io/badge/Renderers-3DGS%20%2B%202DGS%20(Pure%20Torch)-2ea44f)](#quantitative-benchmarks)
 [![Segmentation](https://img.shields.io/badge/Segmentation-YOLO11n--seg%20Tri--Mask-0969da)](#from-cluttered-monocular-rgb-to-027-mb-3d-gaussian-asset)
 [![Model Size](https://img.shields.io/badge/Object%20PLY-0.27%20MB%20(4%2C096%20GS)-8957e5)](#interactive-3d-supersplat--multi-view-inspection)
-[![Tests](https://img.shields.io/badge/Tests-307%20Passing-2ea44f)](#quickstart--reproducibility)
 
 *Turn 26 low-cost `640×480` USB frames into a **`0.27 MB`** relightable/novel-view 3D Gaussian object asset — while benchmarking 3DGS vs. perspective 2DGS surface disks & monocular depth priors under frozen poses.*
 
